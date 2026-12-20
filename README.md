@@ -2,7 +2,7 @@
 
 Програма для стрімерів на Windows: чат Twitch і YouTube в одному вікні, віджети для OBS, анонси ефіру в Telegram і Discord.
 
-> ⚠️ Це тестова версія (до 1.0). Можуть траплятися помилки. Якщо щось не працює, напишіть, будь ласка, у розділ [Issues](../../issues).
+> ⚠️ Це тестова версія (до 1.0). Можуть траплятися помилки. Якщо щось не працює, напишіть, будь ласка, у [Discord](https://discord.gg/SdzpkJ5Yq).
 
 ## Що вміє
 
@@ -32,6 +32,10 @@
 - **Twitch** працює одразу після входу в акаунт
 - **YouTube** поки потребує власного ключа Google. Покрокова інструкція з'явиться в наступних версіях
 
+## Проблеми й пропозиції
+
+Знайшли помилку чи маєте ідею? Пишіть у Discord: https://discord.gg/SdzpkJ5Yq
+
 ## Що змінилося
 
 Усі версії й зміни: [CHANGELOG.md](CHANGELOG.md)
@@ -46,4 +50,4 @@
 
 ---
 
-Автор: Hunter_Zon
+Автор: Hunter_Zon · [Twitch](https://www.twitch.tv/hunter_zon) · [YouTube](https://www.youtube.com/@hunter_zon) · [Telegram](https://t.me/hunter_zon) · [Discord](https://discord.gg/SdzpkJ5Yq)
